@@ -1,3 +1,6 @@
+> **Status: Parked / Retired**
+> This Bicep control-plane repository is parked/retired per [avd-ops decision 0034](https://avd-ops.dev/docs/decisions/0034-consolidate-control-planes-and-park-layers.html). Enterprise IaC is consolidated in [avd-ops/avd-hcl](https://github.com/avd-ops/avd-hcl), and the existing Bicep landing zone remains in [avd-ops/avd-landing-zone](https://github.com/avd-ops/avd-landing-zone).
+
 # avd-azure
 
 Part of [avd-ops](https://avd-ops.dev/), the open toolkit for Azure Virtual Desktop.
